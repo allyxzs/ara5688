@@ -1,0 +1,10 @@
+name: ara5688
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Storm & Flood Preparedness Guide — Interactive storm & flood preparedness guide with educational guidance, myths and truths and FAQs (ARA 5688, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5688:
+    main: src/main.cr
