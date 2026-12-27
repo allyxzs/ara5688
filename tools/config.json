@@ -1,0 +1,33 @@
+{
+ "n": 5688,
+ "name": "Storm & Flood Preparedness Guide",
+ "function": "Interactive storm & flood preparedness guide with educational guidance, myths and truths and FAQs",
+ "palette": "#5390d9",
+ "layout": "road",
+ "port": 56880,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (storm preparedness steps)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 78 a20 20 0 1 1 6-38 a24 24 0 0 1 44 8 a16 16 0 0 1-4 30 Z\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 92 l-6 12 M66 92 l-6 12 M88 92 l-6 12\" stroke=\"#5390d9\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
